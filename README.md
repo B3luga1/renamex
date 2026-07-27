@@ -39,7 +39,7 @@ Cargar la función en tu shell:
 
 ```bash
 # Clona el repositorio
-git clone https://github.com/tu-usuario/renamex.git
+git clone https://github.com/B3luga1/renamex.git
 cd renamex
 
 # Opción 1: cargarla en la sesión actual
